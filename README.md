@@ -23,12 +23,15 @@ https://github.com/ayesha-maymuna33/huurbaken-germany
 - Netlify
 
 ## Brand Identity
+Brand Name: HuurBaken
 
 ### Colors
-- Primary Green: #0F5C4D
-- Dark Navy: #111C24
-- Background: #F6F7F9
-- Accent Green: #5CC4AD
+-Primary Green: #0F5C4D
+-Dark Navy: #111C24
+-Accent Green: #5CC4AD
+-Soft Green: #9AC7BC
+-Background: #F6F7F9
+-Light Grey: #ECEFF3
 
 ### Typography
 - Headings: Outfit
